@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VisionOS</string>
+    <string name="accessibility_desc">Enables VisionOS floating 1-mouse bar, middle-mouse Spotify shortcut (2x), and instant Pitch Black panic mode (3x).</string>
+
+    <style name="VisionTheme" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#090D16</item>
+        <item name="android:colorPrimary">#FFFFFF</item>
+        <item name="android:colorAccent">#5AC8FA</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <style name="BlackoutTheme" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
